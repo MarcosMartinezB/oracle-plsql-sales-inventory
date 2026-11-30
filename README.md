@@ -45,7 +45,7 @@ Colección de scripts en **Oracle SQL y PL/SQL** orientados al diseño relaciona
 
 ### Estructura del Repositorio
 ```text
-Eva2-3-SQL-/
+oracle-plsql-sales-inventory/
 ├── Prueba 2.sql                                     # Gestión de estudiantes, DCL (usuarios/permisos) y PL/SQL
 ├── Prueba 3 Marcos Martinez.sql                     # Sistema de ventas, boletas y control de stock en PL/SQL
 ├── Modelo relacional Prueba 3 Marcos Martinez.jpg   # Diagrama del modelo relacional
@@ -92,7 +92,7 @@ Collection of **Oracle SQL & PL/SQL** scripts demonstrating relational database 
 
 ### Repository Structure
 ```text
-Eva2-3-SQL-/
+oracle-plsql-sales-inventory/
 ├── Prueba 2.sql                                     # Student management, DCL privileges & PL/SQL CRUD
 ├── Prueba 3 Marcos Martinez.sql                     # Sales, invoicing & stock control PL/SQL system
 ├── Modelo relacional Prueba 3 Marcos Martinez.jpg   # Relational schema diagram
